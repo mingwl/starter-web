@@ -3,7 +3,7 @@
 This repository is for showing how Git and GitHub work
 
 ## Introduction
-introduction 2
+introduction 3
 
 ## Purpose
 
