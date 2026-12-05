@@ -7,8 +7,7 @@ introduction 3
 Add a line for rebasing example, more text
 
 ## Purpose
-
-Sample website with plenty of files for demos
+fix here
 
 ## How to contribute
-contribute 2
+contribute
