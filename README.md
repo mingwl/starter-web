@@ -11,4 +11,4 @@ Add a line for rebasing example, more text
 Sample website with plenty of files for demos
 
 ## How to contribute
-contribute
+contribute 2
