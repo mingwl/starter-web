@@ -17,3 +17,5 @@ line19
 line20
 line21
 line23
+stash 1
+stash 2
