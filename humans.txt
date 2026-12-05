@@ -14,4 +14,4 @@
     HTML5, CSS3
     jQuery, Modernizr
 
-# Thank to all 2
+# Thank to all stash 3
